@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: django-tree-queries
-  version: "0.31.0"
+  version: "0.32.0"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/django-tree-queries/django_tree_queries-${{ version }}.tar.gz
-  sha256: 9e995750537730225a0fbfce77f97264e7a28d4a5f78d8bc68dbafe85d7d31b4
+  sha256: 123365e10ea1a72dccdbb2704ae87a4beeb185836a0a8fc9192a5f483ec8384c
 
 build:
   number: 0
@@ -24,10 +24,7 @@ requirements:
     - hatchling
     - pip
   run:
-    - django-js-asset
-    - django
     - python >=${{ python_min }}
-
 tests:
   - python:
       imports:
